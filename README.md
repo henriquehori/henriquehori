@@ -12,7 +12,7 @@ I created this space to track and document my small steps toward building a soli
 
 * 🌍  I'm based in Campinas - São Paulo
 * ✉️  You can contact me at [hhori015@gmail.com](mailto:hhori015@gmail.com)
-* 🧠  I'm currently learning Python and HTML
+* 🧠  I'm currently learning Python, HTML, CSS and React
 * 👥  I'm looking to collaborate on Projects
 * 💬  Always open for chatting!
 
